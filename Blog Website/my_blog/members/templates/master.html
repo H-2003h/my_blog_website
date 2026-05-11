@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Website</title>
+</head>
+<body>
+    <nav>
+    <a href="{% url 'main' %}">Home</a> |
+    <a href="{% url 'blogs' %}">Blogs</a> |
+    <a href="{% url 'users' %}">Users</a> |
+    <a href="{% url 'categories' %}">Categories</a> |
+    <a href="{% url 'comments' %}">Comments</a> |
+    <a href="{% url 'add_comment' %}">Add Comment</a>
+</nav>
+    <hr>
+    {% block content %}{% endblock %}
+    <hr>
+    <footer> All Right Reserved © 2026</footer>
+</body>
+</html>

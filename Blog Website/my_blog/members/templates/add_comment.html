@@ -1,0 +1,29 @@
+{% extends "master.html" %}
+
+{% block content %}
+<h2>Add New Comment</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <p>
+        <label>Post ID:</label><br>
+        <input type="number" name="post_id" placeholder="مثلاً: 1" required>
+    </p>
+
+    <p>
+        <label>User ID:</label><br>
+        <input type="number" name="user_id" placeholder="مثلاً: 2" required>
+    </p>
+
+    <p>
+        <label>Content:</label><br>
+        <textarea name="content" placeholder="اكتب نص التعليق هنا..." required></textarea>
+    </p>
+
+    <button type="submit">Save Comment</button>
+</form>
+
+<br>
+<a href="{% url 'comments' %}">Back to Comments List</a>
+{% endblock %}

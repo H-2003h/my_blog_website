@@ -1,0 +1,15 @@
+{% extends "master.html" %}
+
+{% block content %}
+  <h2>Recent Comments</h2>
+
+
+  <a href="{% url 'add_comment' %}">[ Add Comment ]</a>
+  <hr>
+
+
+  {% for x in comments %}
+    <p>{{ forloop.counter }}. Post ID: {{ x.post.id }}, User ID: {{ x.user.id }}, Content: {{ x.content }}</p>
+  {% endfor %}
+
+{% endblock %}

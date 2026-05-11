@@ -1,0 +1,10 @@
+{% extends 'master.html' %}
+
+{% block content %}
+    <h2>Categories</h2>
+    <ul>
+        {% for cat in categories %}
+            <li>{{ cat.name }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

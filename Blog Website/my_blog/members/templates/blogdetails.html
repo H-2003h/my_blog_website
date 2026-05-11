@@ -1,0 +1,10 @@
+{% extends 'master.html' %}
+
+{% block content %}
+    <h2>{{ post.title }}</h2>
+    <p><strong>Category:</strong> {{ post.category.name }}</p>
+    <p>{{ post.content }}</p>
+    <hr>
+    <p><small>Published on: {{ post.date_published }}</small></p>
+    <a href="{% url 'blogs' %}">Back to Blogs</a>
+{% endblock %}
